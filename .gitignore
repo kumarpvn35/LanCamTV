@@ -1,0 +1,13 @@
+/build
+/app/build
+/.gradle
+local.properties
+*.iml
+.idea/
+
+# Machine-specific notes (home network details)
+HANDOFF.md
+*.apk
+*.keystore
+*.jks
+/.kotlin
